@@ -1,0 +1,24 @@
+# Ignorar todo en el root
+/*
+
+# Pero seguir usando nuestro propio .gitignore
+!.gitignore
+
+# -------------------------
+# Sección .config
+# -------------------------
+# Ignorar todo dentro de .config
+/.config/*
+
+# NO ignorar estas carpetas específicas
+!/.config/Code/
+!/.config/Code/User/
+
+!/.config/hypr/
+!/.config/hypr/**
+
+*
+!.gitignore
+!.config/Code/User
+!.config/hypr/*
+
